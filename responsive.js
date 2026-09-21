@@ -27,9 +27,9 @@ const projectInfo =  [
     description: "In this simulation, I gained hands-on exposure to IT Audit and Technology Risk concepts by analyzing how organizations identify, evaluate, and manage IT-related risks through the use of IT General Controls (ITGCs). I explored key control areas such as access management and change management, and learned how these controls support the confidentiality, integrity, and availability of business systems and data. I analyzed an end-to-end change management process covering development, QA, user acceptance testing (UAT), approval through a change control board (CCB), and production deployment, while identifying where control risks such as unauthorized or improper changes could occur. I also examined how IT Audit functions support financial statement audits by ensuring the reliability of data processed through IT systems. Throughout the simulation, I applied professional skepticism to evaluate audit evidence, identify potential control gaps, and assess whether controls were operating effectively. I also developed probing questions to better understand IT processes, uncover risks, and evaluate control design and effectiveness, while strengthening my communication and stakeholder interviewing skills in a consulting context. This experience reinforced my understanding of IT controls, governance, and risk management principles, and provided practical insight into how Technology Risk professionals assess IT environments and support organizations in strengthening their cybersecurity and compliance posture. "
 },
 {
-    title: "Network Forensics & Incident Investigation",
-    img: "WiresharkNewLab.png",
-    description: "Conducted a hands-on cybersecurity network forensics investigation using Wireshark and TShark to analyze PCAP traffic and reconstruct attacker activity across IRC, DCC, DNS, HTTP, FTP, ICMP, and Ethernet traffic, identifying malicious infrastructure, communication channels, and transferred files. Performed network and file forensics including file recovery, authentication and cryptographic analysis, IP/domain attribution, and password cracking with John the Ripper. Built Python/PyShark automation for PCAP analysis."
+    title: "Ransomware Incident Response & Security Policy Simulation - Group Project",
+    img: "Ransome.png",
+    description: "Developed an organizational cybersecurity ransomware incident response and recovery policy addressing asset classification, exposure factors, ransom-response decisions, business continuity, and regulatory reporting requirements. Designed a double-extortion ransomware scenario targeting student information systems and academic records, assessing confidentiality, integrity, and availability impacts involving PII and education records. Developed cybersecurity response procedures for containment, evidence preservation, eradication, validated backup restoration, service prioritization, outage mitigation, post-incident lessons learned, and reporting compliance."
 },
 {
     title: "PwC Cyber Security Consulting Job Simulation - Forage",
@@ -47,14 +47,19 @@ const projectInfo =  [
     description: "In the simulation I worked on a consulting-style Identity and Access Management (IAM) engagement for TechCorp Enterprises. In this simulation I evaluated TechCorp’s IAM readiness, designed a tailored IAM solutions, and developed a detailed IAM platform implementation plan to ensure secure and efficient access. This experience reinforced how essential IAM is to protecting digital assets and sensitive data, as well as how access governance, RBAC, and MFA are applied across industries to solve real security challenges. I also explored IAM trends for 2025 and reviewed real world case studies in healthcare and financial services to better understand IAM’s practical impact. The final deliverable was a comprehensive PowerPoint presentation outlining a detailed IAM implementation plan for TechCorp." 
 },
 {
-    title: "Tenable Nessus",
-    img: "TenableNessus.png",
-    description: "In this lab, I opened my VM to run Kali Linux and opened Tenable Nessus and ran a valnerability scan on a specific IP range given. I then wrote a detailed report of the vulnerabilities found, how it was found with evidence, and mitigations steps to help increase security measures and prevent any exploitation."
+    title: "Network Forensics & Incident Investigation",
+    img: "WiresharkNewLab.png",
+    description: "Conducted a hands-on cybersecurity network forensics investigation using Wireshark and TShark to analyze PCAP traffic and reconstruct attacker activity across IRC, DCC, DNS, HTTP, FTP, ICMP, and Ethernet traffic, identifying malicious infrastructure, communication channels, and transferred files. Performed network and file forensics including file recovery, authentication and cryptographic analysis, IP/domain attribution, and password cracking with John the Ripper. Built Python/PyShark automation for PCAP analysis."
 },
 {
     title: "Datacom cybersecurity job simulation Risk Assessment - Forage",
     img: "Datacom.png",
     description: "In this cybersecurity job simulation, I focussed on how Datacom's cybersecurity team helps protect it's clients, investigated a cyberattack and produced a comprehensive report documenting findings and outlining key recommendations to improve a client's cybersecurity posture usig OSINT, and conducted a comprehensive risk assessment. " 
+},
+{
+    title: "Tenable Nessus - Vulnerability Assessment",
+    img: "TenableNessus.png",
+    description: "In this lab, I opened my VM to run Kali Linux and opened Tenable Nessus and ran a valnerability scan on a specific IP range given. I then wrote a detailed report of the vulnerabilities found, how it was found with evidence, and mitigations steps to help increase security measures and prevent any exploitation."
 }, 
 {
     title: "Burp Suite",
