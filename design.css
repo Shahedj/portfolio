@@ -347,119 +347,57 @@ img {
     color: white;
 }
 
-
-
-
-
-
-
-
-
 .wordsPlay {
-    display: block !important;
-    position: relative !important;
-    width: max-content;
-    height: 1.3em;
-    overflow: hidden;
+    font-size: 70px;
+    width: 700px;
+    position: relative;
+}
 
-    margin-top: 8px;
-    font-size: 70px !important;
-    line-height: 1.3;
-    white-space: nowrap;
+.wordsPlay::before:hover {
+    color: rgb(195, 0, 255) !important;
 }
 
 .wordsPlay::before {
-    content: "an aspiring cybersecurity consultant";
+    content: "coder";
     color: rgb(231, 56, 114);
-    animation: words 64s steps(1, end) infinite;
-}
-
-.wordsPlay:hover::before {
-    color: rgb(195, 0, 255);
+    animation: words 20s infinite;
 }
 
 .wordsPlay::after {
     content: "";
     position: absolute;
-    top: 0;
-    bottom: auto;
-    right: -4px;
-
-    width: calc(100% + 4px);
-    height: 100%;
-
+    width: calc(100% + 8px);
+    height: 90px;
     background-color: black;
-    border-left: 2px solid white;
-    pointer-events: none;
-
-    animation:
-        loopingLetters 1s step-end infinite,
-        typing 16s steps(36, end) infinite;
-}
-
-/* Eight phrases, each displayed for four seconds */
-@keyframes words {
-    0% {
-        content: "an aspiring cybersecurity consultant";
-    }
-
-    12.5% {
-        content: "a cyber risk enthusiast";
-    }
-
-    25% {
-        content: "a cybersecurity graduate student";
-    }
-
-    37.5% {
-        content: "a technology risk enthusiast";
-    }
-
-    50% {
-        content: "an aspiring GRC professional";
-    }
-
-    62.5% {
-        content: "a learner";
-    }
-
-    75% {
-        content: "a developer";
-    }
-
-    87.5%, 100% {
-        content: "a designer";
-    }
-}
-
-/* Reveal, pause, then erase each phrase */
-@keyframes typing {
-    0%, 12% {
-        width: calc(100% + 4px);
-    }
-
-    42%, 70% {
-        width: 0;
-    }
-
-    100% {
-        width: calc(100% + 4px);
-    }
+    border-left: 2px solid rgb(255, 255, 255);
+    right: -6px;
+    animation: loopingLetters 0.8s infinite, typing 20s steps(14) infinite;
 }
 
 @keyframes loopingLetters {
-    0%, 100% {
-        border-left-color: white;
-    }
-
-    50% {
-        border-left-color: transparent;
+    to {
+        border-left: 2px solid rgb(0, 0, 0);
     }
 }
 
+@keyframes words {
+    0%,
+    20% {
+        content: "learner";
+    }
+
+    21%,
+    40% {
+        content: "developer";
+    }
+
+    41%,
+    60% {
+        content: "designer";
+    }
+}
 
 @keyframes typing {
-
     10%,
     15%,
     30%,
