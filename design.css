@@ -390,35 +390,35 @@ img {
 
 @keyframes words {
     0%, 12% {
-        content: "an aspiring cybersecurity consultant";
+        content: "aspiring cybersecurity consultant";
     }
 
     13%, 24% {
-        content: "a cyber risk enthusiast";
+        content: "cyber risk enthusiast";
     }
 
     25%, 37% {
-        content: "a cybersecurity graduate student";
+        content: "cybersecurity graduate student";
     }
 
     38%, 49% {
-        content: "a technology risk enthusiast";
+        content: "technology risk enthusiast";
     }
 
     50%, 62% {
-        content: "a GRC enthusiast";
+        content: "GRC enthusiast";
     }
 
     63%, 74% {
-        content: "a learner";
+        content: "learner";
     }
 
     75%, 87% {
-        content: "a developer";
+        content: "developer";
     }
 
     88%, 100% {
-        content: "a designer";
+        content: "designer";
     }
 }
 
