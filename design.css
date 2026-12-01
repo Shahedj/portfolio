@@ -386,24 +386,41 @@ img {
     }
 }
 
+
+
+
 @keyframes words {
-
-    0%,
-    20% {
-        content: "learner";
+    0%, 13% {
+        content: "a learner";
     }
 
-    21%,
-    40% {
-        content: "developer";
+    14%, 27% {
+        content: "a developer";
     }
 
-    41%,
-    60% {
-        content: "designer";
+    28%, 41% {
+        content: "a designer";
     }
 
+    42%, 55% {
+        content: "an aspiring cybersecurity consultant";
+    }
+
+    56%, 69% {
+        content: "a cyber risk enthusiast";
+    }
+
+    70%, 83% {
+        content: "a technology risk enthusiast";
+    }
+
+    84%, 100% {
+        content: "a cybersecurity graduate student";
+    }
 }
+
+
+
 
 @keyframes typing {
 
