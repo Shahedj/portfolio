@@ -388,37 +388,39 @@ img {
 
 
 
-
 @keyframes words {
-    0%, 13% {
-        content: "a learner";
-    }
-
-    14%, 27% {
-        content: "a developer";
-    }
-
-    28%, 41% {
-        content: "a designer";
-    }
-
-    42%, 55% {
+    0%, 12% {
         content: "an aspiring cybersecurity consultant";
     }
 
-    56%, 69% {
+    13%, 24% {
         content: "a cyber risk enthusiast";
     }
 
-    70%, 83% {
+    25%, 37% {
+        content: "a cybersecurity graduate student";
+    }
+
+    38%, 49% {
         content: "a technology risk enthusiast";
     }
 
-    84%, 100% {
-        content: "a cybersecurity graduate student";
+    50%, 62% {
+        content: "a GRC enthusiast";
+    }
+
+    63%, 74% {
+        content: "a learner";
+    }
+
+    75%, 87% {
+        content: "a developer";
+    }
+
+    88%, 100% {
+        content: "a designer";
     }
 }
-
 
 
 
