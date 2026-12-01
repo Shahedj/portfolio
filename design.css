@@ -347,22 +347,26 @@ img {
     color: white;
 }
 
-.wordsPlay {
-    display: inline-block;
-    position: relative;
-    width: max-content;
-    white-space: nowrap;
 
-    /* Smaller text helps the longer phrases fit */
-    font-size: clamp(14px, 2vw, 30px);
+
+
+
+
+
+.wordsPlay {
+    display: block;
+    width: max-content;
+    margin-top: 8px;
+    font-size: clamp(20px, 3.5vw, 48px);
     line-height: 1.3;
-    vertical-align: baseline;
+    white-space: nowrap;
 }
+
 
 .wordsPlay::before {
     content: "an aspiring cybersecurity consultant";
     color: rgb(231, 56, 114);
-    animation: words 32s steps(1, end) infinite;
+    animation: words 64s steps(1, end) infinite;
 }
 
 .wordsPlay:hover::before {
@@ -381,7 +385,7 @@ img {
 
     animation:
         loopingLetters 0.8s step-end infinite,
-        typing 4s steps(36, end) infinite;
+        typing 8s steps(36, end) infinite;
 }
 
 /* Eight phrases, each displayed for four seconds */
