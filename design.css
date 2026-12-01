@@ -388,12 +388,16 @@ img {
 
     21%,
     40% {
-        content: "developer";
+        content: "GRC learner";
     }
 
     41%,
     60% {
-        content: "designer";
+        content: "developer";
+    }
+
+    61%, 100% {
+        content: "cyber learner";
     }
 }
 
